@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR6t0321/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0321/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0321_001-T.yaml, hash: 'sha256:147c594372f95ccc055595e4389a1abac1f20bd62703391b7e236d96d264a0dd'}
+  - {seq: 2, filename: KR6t0321_002-T.yaml, hash: 'sha256:81c2f8a299f298aff467906ad43f106eac1f0192cb86ad3852f8847413462550'}
+  - {seq: 3, filename: KR6t0321_003-T.yaml, hash: 'sha256:96c07fbab6aa09d4d3bae7e32fe55dffec00cf3b40c13436ca589e7c57fce411'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0321_001-T.markers.yaml, hash: 'sha256:9e843133a495b6c900321ba555482af08b394a4d91fe8e04aa4a0676cd855b36'}
+  - {seq: 2, role: markers, filename: assets/KR6t0321_002-T.markers.yaml, hash: 'sha256:a6c68df6be5415d6defc25ab54dd45b06ad55bd58da4ae44087100f4afa35165'}
+  - {seq: 3, role: markers, filename: assets/KR6t0321_003-T.markers.yaml, hash: 'sha256:606c037dc84d0339dbe5bedc1934a89827eb27b4051be21b699ce4d30fd7b6fb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1313
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1642
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1069
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6t0321_T_003-0288c09.h.3
+    span:
+    - body
+    - 0
+    - 1069
+  label: 歸命本願抄下
+  type: section
+  level: 2
+metadata:
+  title: 歸命本願抄
+  identifiers:
+    krp: KR6t0321
+    canon: T
+    vol: '83'
+    'no': '2615'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0321.xml
+  edition:
+    short: T
+hash: sha256:1e042f48cc882a1159611eac92b9f85c7a5ec59f5fc4690891e8e8e8933b17a7
